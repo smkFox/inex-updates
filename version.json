@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "build": 11,
-  "minimumSupportedBuild": 11,
-  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.0/inex-1.1.0+11.apk",
+  "version": "1.1.1",
+  "build": 12,
+  "minimumSupportedBuild": 12,
+  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.1/inex-1.1.1+12.apk",
   "releaseNotes": [
-    "Introduced exact integer-based money calculations",
-    "Migrated local and cloud financial data",
-    "Improved currency conversion and debt split precision"
+    "Added account and category directions to transaction history",
+    "Added author attribution for new transactions",
+    "Improved card layout, amount display, and drag scrolling"
   ]
 }
