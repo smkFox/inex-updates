@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "build": 12,
-  "minimumSupportedBuild": 12,
-  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.1/inex-1.1.1+12.apk",
+  "version": "1.1.2",
+  "build": 13,
+  "minimumSupportedBuild": 13,
+  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.2/inex-1.1.2+13.apk",
   "releaseNotes": [
-    "Added account and category directions to transaction history",
-    "Added author attribution for new transactions",
-    "Improved card layout, amount display, and drag scrolling"
+    "Added display names for shared budget members",
+    "Added display names to shared transaction history",
+    "Added onboarding for display names"
   ]
 }
