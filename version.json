@@ -1,12 +1,9 @@
 {
-  "version": "1.1.4",
-  "build": 15,
+  "version": "1.1.5",
+  "build": 16,
   "minimumSupportedBuild": 13,
-  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.4/inex-1.1.4+15.apk",
+  "apkUrl": "https://github.com/smkFox/inex-updates/releases/download/v1.1.5/inex-1.1.5+16.apk",
   "releaseNotes": [
-    "Improved budget sync on startup and resume, with pull-to-refresh",
-    "Added transaction filters and expandable totals by category and account",
-    "Remembered the last transfer budgets and accounts on this device",
-    "Improved note suggestions, card amounts, dialogs, buttons and the side menu"
+    "Centered the loading indicator and message during sync and invite acceptance"
   ]
 }
